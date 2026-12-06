@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "Write|Edit",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python .apm/hooks/scripts/travel_gate_hook.py"
+          }
+        ]
+      }
+    ]
+  }
+}

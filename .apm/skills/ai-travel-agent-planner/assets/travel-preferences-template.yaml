@@ -1,0 +1,43 @@
+brand: AI Travel Agent Planner
+stateless: true
+requiresLogin: false
+database: none
+
+currencies:
+  - USD
+  - INR
+  - EUR
+  - GBP
+  - JPY
+  - AUD
+  - CAD
+
+travelTimeOptions:
+  - "Morning Flight • Balanced Pace"
+  - "Early Morning Rail • Scenic Pace"
+  - "Afternoon Departure • Relaxed Pace"
+  - "Evening / Overnight • Express Pace"
+  - "Flexible • Slow Travel"
+
+hotelPreferences:
+  - "Boutique Hotel"
+  - "Luxury Resort"
+  - "Budget / Hostel"
+  - "Heritage Stay / Ryokan"
+  - "Eco-Villa / Homestay"
+
+foodPreferences:
+  - "Local Authentic"
+  - "Vegetarian-Friendly"
+  - "Pure Vegetarian"
+  - "Vegan & Organic"
+  - "Street Food Explorer"
+  - "Fine Dining"
+  - "Halal-Friendly"
+
+budgetAllocationPercent:
+  Accommodation: 36
+  TransportAndTransit: 26
+  FoodAndDining: 18
+  ActivitiesAndEntry: 12
+  SmartBuffer: 8

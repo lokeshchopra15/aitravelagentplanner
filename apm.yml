@@ -1,0 +1,10 @@
+name: ai-travel-agent-planner
+version: 1.0.0
+description: Stateless AI Travel Agent Planner package with Gemini itinerary generation, concierge agent, prompts, and secret-guard hooks.
+author: AI Travel Agent Planner
+targets:
+  - claude
+  - copilot
+dependencies:
+  apm: []
+scripts: {}
