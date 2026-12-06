@@ -1,6 +1,6 @@
 services:
   - type: web
-    name: ai-travel-agent-planner
+    name: AITravelAgentPlanner
     runtime: docker
     dockerfilePath: ./Dockerfile
     plan: free
